@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kegiatan - SD Negeri 13 Pendopo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="brand">
+        <img src="assets/logodetilas.jpeg" alt="Logo SD Negeri 13 Pendopo">
+        <div class="brand-text">
+          <h1>SD Negeri 13 Pendopo</h1>
+          <span>Kabupaten Empat Lawang</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Beranda</a></li>
+
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" id="menuProfil">Profil <span>&#9662;</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="profil.html#identitas">Identitas Sekolah</a></li>
+            <li><a href="profil.html#vmt">Visi, Misi &amp; Tujuan</a></li>
+            <li><a href="guru.html">Guru &amp; Tendik</a></li>
+            <li><a href="kegiatan.html#fasilitas">Sarana &amp; Prasarana</a></li>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle active" id="menuKegiatan">Kegiatan <span>&#9662;</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="kegiatan.html#pembiasaan">Pembiasaan Karakter</a></li>
+            <li><a href="kegiatan.html#ekskul">Ekstrakurikuler</a></li>
+          </ul>
+        </li>
+
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HEADER HALAMAN -->
+  <section class="page-header">
+    <div class="container">
+      <h2 id="pageTitle">Kegiatan Sekolah</h2>
+      <p id="pageDesc">Dokumentasi kegiatan siswa SD Negeri 13 Pendopo</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- BAGIAN 1: SARANA & PRASARANA -->
+      <div id="fasilitas" class="kegiatan-tab" style="display: none;">
+        <div class="section-title">
+          <h3>Sarana &amp; Prasarana</h3>
+          <p>Sarana dan prasarana penunjang proses belajar mengajar yang nyaman dan modern (klik foto untuk memperbesar).</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <img src="assets/PID.jpeg" alt="Papan Interaktif Digital (PID)"
+                 onclick="bukaFoto('assets/PID.jpeg', 'Papan Interaktif Digital (PID) SD Negeri 13 Pendopo')"
+                 style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px; cursor: pointer;">
+            <h4>Papan Interaktif Digital (PID)</h4>
+            <p>Media pembelajaran berbasis layar sentuh digital yang membantu guru menyajikan materi interaktif sehingga siswa lebih aktif dan antusias di kelas.</p>
+          </div>
+
+          <div class="card">
+            <img src="assets/Lapanganupacara.jpeg" alt="Lapangan Upacara"
+                 onclick="bukaFoto('assets/Lapanganupacara.jpeg', 'Lapangan Upacara SD Negeri 13 Pendopo')"
+                 style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px; cursor: pointer;">
+            <h4>Lapangan Upacara</h4>
+            <p>Area lapangan sekolah yang luas untuk pelaksanaan upacara bendera hari Senin, senam pagi bersama, olahraga, dan kegiatan luar ruangan.</p>
+          </div>
+
+          <div class="card">
+            <img src="assets/Ruangkelas.jpeg" alt="Ruang Kelas"
+                 onclick="bukaFoto('assets/Ruangkelas.jpeg', 'Ruang Kelas SD Negeri 13 Pendopo')"
+                 style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px; cursor: pointer;">
+            <h4>Ruang Kelas</h4>
+            <p>Ruang belajar yang bersih, nyaman, dan tertata rapi dengan pencahayaan serta sirkulasi udara yang baik untuk mendukung konsentrasi dan kenyamanan siswa saat belajar.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN 2: KEGIATAN PEMBIASAAN KARAKTER -->
+      <div id="pembiasaan" class="kegiatan-tab" style="display: none;">
+        <div class="section-title">
+          <h3>Kegiatan Pembiasaan Karakter</h3>
+          <p>Rutinitas positif untuk membentuk karakter religius, sehat jasmani, dan peduli lingkungan (klik foto untuk memperbesar).</p>
+        </div>
+
+        <!-- Upacara Bendera -->
+        <div class="ekskul-box" style="border-left-color: var(--hijau-aksen);">
+          <div class="ekskul-header">
+            <h4>Upacara Bendera</h4>
+            <p>Kegiatan rutin setiap hari Senin pagi di lapangan sekolah untuk menanamkan rasa cinta tanah air, nasionalisme, kedisiplinan, serta menghormati jasa para pahlawan.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item" onclick="bukaFoto('assets/Upacara1.jpeg', 'Petugas Upacara Bendera')">
+              <img src="assets/Upacara1.jpeg" alt="Upacara Bendera 1">
+              <figcaption>Petugas Upacara</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Upacara2.jpeg', 'Pengibaran Bendera Merah Putih')">
+              <img src="assets/Upacara2.jpeg" alt="Upacara Bendera 2">
+              <figcaption>Pengibaran Bendera</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Upacara3.jpeg', 'Barisan Siswa Mengikuti Upacara')">
+              <img src="assets/Upacara3.jpeg" alt="Upacara Bendera 3">
+              <figcaption>Barisan Siswa</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Yasinan Bersama -->
+        <div class="ekskul-box">
+          <div class="ekskul-header">
+            <h4>Yasinan Bersama</h4>
+            <p>Kegiatan rutin pembacaan Surat Yasin dan doa bersama di halaman sekolah untuk menanamkan nilai keimanan dan akhlak mulia sejak dini.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item" onclick="bukaFoto('assets/Yasinan1.jpeg', 'Kegiatan Yasinan Rutin Bersama di Halaman Sekolah')">
+              <img src="assets/Yasinan1.jpeg" alt="Kegiatan Yasinan 1">
+              <figcaption>Barisan Siswa Mengikuti Yasinan</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Yasinan2.jpeg', 'Suasana Khidmat Pembacaan Surat Yasin')">
+              <img src="assets/Yasinan2.jpeg" alt="Kegiatan Yasinan 2">
+              <figcaption>Pembacaan Surat Yasin &amp; Doa Bersama</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Yasinan3.jpeg', 'Tausiyah dan Pembinaan Karakter Religius')">
+              <img src="assets/Yasinan3.jpeg" alt="Kegiatan Yasinan 3">
+              <figcaption>Pembinaan Karakter &amp; Tausiyah</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- PELITA -->
+        <div class="ekskul-box" style="border-left-color: var(--hijau-aksen);">
+          <div class="ekskul-header">
+            <h4>PELITA (Pembiasaan Literasi Pelafalan Bacaan Shalat)</h4>
+            <p>Program pembiasaan yang melatih siswa melafalkan, memahami, dan mempraktikkan bacaan shalat secara baik dan benar sebagai bekal ibadah sehari-hari.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item" onclick="bukaFoto('assets/Pelita1.jpeg', 'Kegiatan PELITA - Pembiasaan Literasi Pelafalan Bacaan Shalat')">
+              <img src="assets/Pelita1.jpeg" alt="PELITA 1">
+              <figcaption>Barisan Siswa Mengikuti Kegiatan PELITA</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Pelita2.jpeg', 'Praktik dan Bimbingan Bacaan Shalat Siswa')">
+              <img src="assets/Pelita2.jpeg" alt="PELITA 2">
+              <figcaption>Bimbingan dan Pelafalan Bacaan Shalat</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Pelita3.jpeg', 'Praktik Gerakan dan Bacaan Shalat di Halaman Sekolah')">
+              <img src="assets/Pelita3.jpeg" alt="PELITA 3">
+              <figcaption>Praktik Gerakan &amp; Bacaan Shalat</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Senam Bersama -->
+        <div class="ekskul-box">
+          <div class="ekskul-header">
+            <h4>Senam Pagi Bersama</h4>
+            <p>Kegiatan rutin di lapangan sekolah untuk menjaga kebugaran jasmani, kekompakan, dan semangat belajar siswa serta guru.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item" onclick="bukaFoto('assets/Senam1.jpeg', 'Senam Pagi Bersama di Lapangan SD Negeri 13 Pendopo')">
+              <img src="assets/Senam1.jpeg" alt="Senam Pagi 1">
+              <figcaption>Senam Pagi Bersama Siswa &amp; Guru</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Senam2.jpeg', 'Barisan Siswa Mengikuti Senam Pagi')">
+              <img src="assets/Senam2.jpeg" alt="Senam Pagi 2">
+              <figcaption>Barisan Siswa di Lapangan</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Senam3.jpeg', 'Suasana Senam Pagi SD Negeri 13 Pendopo')">
+              <img src="assets/Senam3.jpeg" alt="Senam Pagi 3">
+              <figcaption>Aktivitas Kebugaran Bersama</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- SADESA -->
+        <div class="ekskul-box" style="border-left-color: var(--hijau-aksen);">
+          <div class="ekskul-header">
+            <h4>SADESA (Sabtu Dedikasi Sampah dan Tanaman)</h4>
+            <p>Kegiatan gotong royong untuk membersihkan lingkungan sekolah, memilah sampah, serta merawat tanaman agar sekolah selalu hijau, bersih, dan asri.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item" onclick="bukaFoto('assets/Sadesa1.jpeg', 'Kegiatan SADESA - Gotong Royong Kebersihan dan Perawatan Tanaman')">
+              <img src="assets/Sadesa1.jpeg" alt="SADESA 1">
+              <figcaption>Gotong Royong Kebersihan &amp; Tanaman</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Sadesa2.jpeg', 'Kegiatan SADESA - Membersihkan Halaman Sekolah Bersama')">
+              <img src="assets/Sadesa2.jpeg" alt="SADESA 2">
+              <figcaption>Membersihkan Halaman Sekolah</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Sadesa3.jpeg', 'Kegiatan SADESA - Merawat Lingkungan Hijau dan Asri')">
+              <img src="assets/Sadesa3.jpeg" alt="SADESA 3">
+              <figcaption>Merawat Lingkungan Hijau &amp; Asri</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN 3: EKSTRAKURIKULER -->
+      <div id="ekskul" class="kegiatan-tab" style="display: none;">
+        <div class="section-title">
+          <h3>Kegiatan Ekstrakurikuler</h3>
+          <p>Wadah pengembangan minat, bakat, kepemimpinan, dan kreativitas seni peserta didik (klik foto untuk memperbesar).</p>
+        </div>
+
+        <!-- Pramuka (6 Foto) -->
+        <div class="ekskul-box">
+          <div class="ekskul-header">
+            <h4>Ekstrakurikuler Pramuka</h4>
+            <p>Membentuk jiwa kepemimpinan, kedisiplinan, kemandirian, dan kecintaan terhadap alam melalui latihan rutin dan kegiatan jelajah alam (hiking).</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item" onclick="bukaFoto('assets/Pramuka1.jpeg', 'Apel Persiapan Kegiatan Pramuka di Depan Sekolah')">
+              <img src="assets/Pramuka1.jpeg" alt="Pramuka 1">
+              <figcaption>Apel &amp; Barisan Persiapan</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Pramuka2.jpeg', 'Latihan Baris-Berbaris dan Ketangkasan di Lapangan')">
+              <img src="assets/Pramuka2.jpeg" alt="Pramuka 2">
+              <figcaption>Latihan Ketangkasan &amp; PBB</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Kegiatan hiking1.jpeg', 'Briefing Pembina Sebelum Keberangkatan Hiking')">
+              <img src="assets/Kegiatan hiking1.jpeg" alt="Kegiatan Hiking 1">
+              <figcaption>Briefing &amp; Pengecekan Regu</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Kegiatan hiking2.jpeg', 'Istirahat dan Makan Siang Bersama Setelah Hiking')">
+              <img src="assets/Kegiatan hiking2.jpeg" alt="Kegiatan Hiking 2">
+              <figcaption>Istirahat &amp; Makan Bersama</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Kegiatan hiking3.jpeg', 'Kegiatan Penjelajahan Alam (Hiking) Siswa Pramuka')">
+              <img src="assets/Kegiatan hiking3.jpeg" alt="Kegiatan Hiking 3">
+              <figcaption>Penjelajahan Alam (Hiking)</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/hiking4.jpeg', 'Kebersamaan Regu Pramuka di Lokasi Kegiatan')">
+              <img src="assets/hiking4.jpeg" alt="Hiking 4">
+              <figcaption>Dokumentasi Regu di Lapangan</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Seni Paduan Suara -->
+        <div class="ekskul-box" style="border-left-color: var(--hijau-aksen);">
+          <div class="ekskul-header">
+            <h4>Ekstrakurikuler Seni Paduan Suara</h4>
+            <p>Melatih olah vokal, harmonisasi suara, dan kekompakan siswa dalam menyanyikan lagu-lagu wajib nasional maupun lagu daerah.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item" onclick="bukaFoto('assets/logodetilas.jpeg', 'Latihan Paduan Suara SD Negeri 13 Pendopo')">
+              <img src="assets/logodetilas.jpeg" alt="Paduan Suara 1">
+              <figcaption>Latihan Olah Vokal (Foto Menyusul)</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/logodetilas.jpeg', 'Penampilan Paduan Suara pada Upacara Bendera')">
+              <img src="assets/logodetilas.jpeg" alt="Paduan Suara 2">
+              <figcaption>Tim Paduan Suara Upacara (Foto Menyusul)</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/logodetilas.jpeg', 'Pentas Seni Paduan Suara Sekolah')">
+              <img src="assets/logodetilas.jpeg" alt="Paduan Suara 3">
+              <figcaption>Penampilan Acara Sekolah (Foto Menyusul)</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Seni Tari (2 Foto, Posisi Tengah) -->
+        <div class="ekskul-box">
+          <div class="ekskul-header">
+            <h4>Ekstrakurikuler Seni Tari</h4>
+            <p>Melestarikan budaya daerah Sumatera Selatan dan nusantara melalui latihan gerak tari tradisional maupun tari kreasi anak.</p>
+          </div>
+          <div class="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); max-width: 760px; margin: 0 auto; gap: 20px;">
+            <figure class="gallery-item" onclick="bukaFoto('assets/Menari2.jpeg', 'Penampilan Seni Tari SD Negeri 13 Pendopo')">
+              <img src="assets/Menari2.jpeg" alt="Penampilan Seni Tari">
+              <figcaption>Penampilan Seni Tari</figcaption>
+            </figure>
+            <figure class="gallery-item" onclick="bukaFoto('assets/Menari1.jpeg', 'Latihan Gerak dan Koreografi Seni Tari')">
+              <img src="assets/Menari1.jpeg" alt="Latihan Seni Tari">
+              <figcaption>Latihan Seni Tari</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MODAL LIGHTBOX (PERBESAR FOTO) -->
+  <div class="lightbox" id="lightboxModal" onclick="tutupFoto()">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightboxImg" src="" alt="Perbesar Foto">
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>SD Negeri 13 Pendopo</h4>
+          <p>Sekolah dasar negeri yang berkomitmen mencetak peserta didik unggul dalam prestasi, berkarakter Pancasila, dan peduli lingkungan.</p>
+        </div>
+        <div>
+          <h4>Menu Cepat</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil Sekolah</a></li>
+            <li><a href="guru.html">Guru &amp; Tendik</a></li>
+            <li><a href="kegiatan.html">Sarana &amp; Prasarana</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Alamat &amp; Kontak</h4>
+          <p>Desa Gunung Meraksa Baru, Kecamatan Pendopo, Kabupaten Empat Lawang, Sumatera Selatan 31593</p>
+          <p>Email: sdn13pendopo@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 SD Negeri 13 Pendopo. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT MENU GARIS 3, DROPDOWN, LIGHTBOX & PINDAH BAGIAN -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.dropdown-toggle').forEach(toggle => {
+      toggle.addEventListener('click', (e) => {
+        e.preventDefault();
+        toggle.parentElement.classList.toggle('open');
+      });
+    });
+
+    function bukaFoto(sumber, keterangan) {
+      document.getElementById('lightboxImg').src = sumber;
+      document.getElementById('lightboxCaption').textContent = keterangan;
+      document.getElementById('lightboxModal').classList.add('open');
+    }
+
+    function tutupFoto() {
+      document.getElementById('lightboxModal').classList.remove('open');
+    }
+
+    // Tampilkan hanya 1 bagian sesuai sub-menu yang diklik
+    function tampilkanBagianKegiatan() {
+      const hash = window.location.hash || '#pembiasaan';
+      const fasilitas = document.getElementById('fasilitas');
+      const pembiasaan = document.getElementById('pembiasaan');
+      const ekskul = document.getElementById('ekskul');
+      const pageTitle = document.getElementById('pageTitle');
+      const pageDesc = document.getElementById('pageDesc');
+      const menuProfil = document.getElementById('menuProfil');
+      const menuKegiatan = document.getElementById('menuKegiatan');
+
+      fasilitas.style.display = 'none';
+      pembiasaan.style.display = 'none';
+      ekskul.style.display = 'none';
+      menuProfil.classList.remove('active');
+      menuKegiatan.classList.remove('active');
+
+      if (hash === '#fasilitas') {
+        fasilitas.style.display = 'block';
+        pageTitle.textContent = 'Sarana & Prasarana';
+        pageDesc.textContent = 'Sarana dan prasarana pendukung pembelajaran SD Negeri 13 Pendopo';
+        menuProfil.classList.add('active');
+      } else if (hash === '#ekskul') {
+        ekskul.style.display = 'block';
+        pageTitle.textContent = 'Ekstrakurikuler';
+        pageDesc.textContent = 'Pengembangan minat, bakat, dan kreativitas siswa SD Negeri 13 Pendopo';
+        menuKegiatan.classList.add('active');
+      } else {
+        pembiasaan.style.display = 'block';
+        pageTitle.textContent = 'Pembiasaan Karakter';
+        pageDesc.textContent = 'Kegiatan rutin pembentukan karakter, kebugaran, dan kepedulian lingkungan';
+        menuKegiatan.classList.add('active');
+      }
+
+      navLinks.classList.remove('active');
+      window.scrollTo(0, 0);
+    }
+
+    window.addEventListener('hashchange', tampilkanBagianKegiatan);
+    window.addEventListener('load', tampilkanBagianKegiatan);
+  </script>
+
+</body>
+</html>

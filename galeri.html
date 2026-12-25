@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri - SD Negeri 13 Pendopo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="brand">
+        <img src="assets/logodetilas.jpeg" alt="Logo SD Negeri 13 Pendopo">
+        <div class="brand-text">
+          <h1>SD Negeri 13 Pendopo</h1>
+          <span>Kabupaten Empat Lawang</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Beranda</a></li>
+
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle">Profil <span>&#9662;</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="profil.html#identitas">Identitas Sekolah</a></li>
+            <li><a href="profil.html#vmt">Visi, Misi &amp; Tujuan</a></li>
+            <li><a href="guru.html">Guru &amp; Tendik</a></li>
+            <li><a href="kegiatan.html#fasilitas">Sarana &amp; Prasarana</a></li>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle">Kegiatan <span>&#9662;</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="kegiatan.html#pembiasaan">Pembiasaan Karakter</a></li>
+            <li><a href="kegiatan.html#ekskul">Ekstrakurikuler</a></li>
+          </ul>
+        </li>
+
+        <li><a href="galeri.html" class="active">Galeri</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HEADER HALAMAN -->
+  <section class="page-header">
+    <div class="container">
+      <h2>Galeri Sekolah</h2>
+      <p>Dokumentasi lomba, prestasi, dan kegiatan belajar siswa SD Negeri 13 Pendopo</p>
+    </div>
+  </section>
+
+  <!-- KONTEN GALERI -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h3>Dokumentasi &amp; Prestasi</h3>
+        <p>Kumpulan momen kegiatan lomba dan aktivitas sekolah (klik foto untuk memperbesar).</p>
+      </div>
+
+      <!-- 1. Lomba Sepak Bola (3 Foto) -->
+      <div class="ekskul-box">
+        <div class="ekskul-header">
+          <h4>Lomba Sepak Bola</h4>
+          <p>Partisipasi dan semangat sportivitas siswa SD Negeri 13 Pendopo dalam ajang lomba sepak bola.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item" onclick="bukaFoto('assets/Sepakbola2.jpeg', 'Foto Bersama Pemain dan Pembina')">
+            <img src="assets/Sepakbola2.jpeg" alt="Lomba Sepak Bola 2">
+            <figcaption>Pemain &amp; Pembina</figcaption>
+          </figure>
+          <figure class="gallery-item" onclick="bukaFoto('assets/Sepakbola3.jpeg', 'Persiapan Tim di Lapangan')">
+            <img src="assets/Sepakbola3.jpeg" alt="Lomba Sepak Bola 3">
+            <figcaption>Persiapan Tim</figcaption>
+          </figure>
+          <figure class="gallery-item" onclick="bukaFoto('assets/Sepakbola4.jpeg', 'Barisan Pemain di Lapangan Hijau')">
+            <img src="assets/Sepakbola4.jpeg" alt="Lomba Sepak Bola 4">
+            <figcaption>Barisan di Lapangan</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- 2. Lomba Gerak Jalan (HUT RI) (3 Foto) -->
+      <div class="ekskul-box" style="border-left-color: var(--hijau-aksen);">
+        <div class="ekskul-header">
+          <h4>Lomba Gerak Jalan (HUT RI)</h4>
+          <p>Kedisiplinan, kekompakan, dan kerapian barisan siswa dalam mengikuti Lomba Gerak Jalan memeriahkan peringatan HUT RI.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item" onclick="bukaFoto('assets/Lombaltbb1.jpeg', 'Foto Bersama Tim Gerak Jalan SD Negeri 13 Pendopo')">
+            <img src="assets/Lombaltbb1.jpeg" alt="Lomba Gerak Jalan 1">
+            <figcaption>Foto Bersama Tim</figcaption>
+          </figure>
+          <figure class="gallery-item" onclick="bukaFoto('assets/Lombaltbb2.jpeg', 'Penampilan Barisan Gerak Jalan')">
+            <img src="assets/Lombaltbb2.jpeg" alt="Lomba Gerak Jalan 2">
+            <figcaption>Penampilan Barisan</figcaption>
+          </figure>
+          <figure class="gallery-item" onclick="bukaFoto('assets/Lombaltbb3.jpeg', 'Kekompakan Regu Gerak Jalan')">
+            <img src="assets/Lombaltbb3.jpeg" alt="Lomba Gerak Jalan 3">
+            <figcaption>Kekompakan Regu</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- 3. Lomba Bertutur Cerita Rakyat (3 Foto) -->
+      <div class="ekskul-box">
+        <div class="ekskul-header">
+          <h4>Lomba Bertutur Cerita Rakyat</h4>
+          <p>Pengembangan literasi, keberanian tampil, dan pelestarian budaya daerah melalui lomba bertutur cerita rakyat.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item" onclick="bukaFoto('assets/Lombabcr1.jpeg', 'Peserta dan Pendamping Lomba Bertutur Cerita Rakyat')">
+            <img src="assets/Lombabcr1.jpeg" alt="Lomba Bertutur 1">
+            <figcaption>Peserta &amp; Pendamping</figcaption>
+          </figure>
+          <figure class="gallery-item" onclick="bukaFoto('assets/Lombabcr2.jpeg', 'Dokumentasi Lomba Bertutur Cerita Rakyat')">
+            <img src="assets/Lombabcr2.jpeg" alt="Lomba Bertutur 2">
+            <figcaption>Dokumentasi Lomba</figcaption>
+          </figure>
+          <figure class="gallery-item" onclick="bukaFoto('assets/Lombabcr3.jpeg', 'Foto Bersama Usai Lomba Bertutur Cerita Rakyat')">
+            <img src="assets/Lombabcr3.jpeg" alt="Lomba Bertutur 3">
+            <figcaption>Foto Bersama</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- 4. Kegiatan Belajar (3 Foto) -->
+      <div class="ekskul-box" style="border-left-color: var(--hijau-aksen);">
+        <div class="ekskul-header">
+          <h4>Kegiatan Belajar</h4>
+          <p>Aktivitas pembelajaran aktif, praktik seni budaya (ecoprint), dan proyek kreatif siswa SD Negeri 13 Pendopo.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item" onclick="bukaFoto('assets/Karyaseniecoprint1.jpeg', 'Karya Seni Ecoprint SD Negeri 13 Pendopo')">
+            <img src="assets/Karyaseniecoprint1.jpeg" alt="Karya Seni Ecoprint 1">
+            <figcaption>Karya Seni Ecoprint</figcaption>
+          </figure>
+          <figure class="gallery-item" onclick="bukaFoto('assets/Karyaseniecoprint2.jpeg', 'Pameran Karya Seni Ecoprint Siswa')">
+            <img src="assets/Karyaseniecoprint2.jpeg" alt="Karya Seni Ecoprint 2">
+            <figcaption>Pameran Hasil Ecoprint</figcaption>
+          </figure>
+          <figure class="gallery-item" onclick="bukaFoto('assets/Karyaseniecoprint3.jpeg', 'Proses Pembuatan Karya Seni Ecoprint di Kelas')">
+            <img src="assets/Karyaseniecoprint3.jpeg" alt="Karya Seni Ecoprint 3">
+            <figcaption>Proses Pembuatan</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- 5. Pengambilan Rapor Siswa (5 Foto) -->
+      <div class="ekskul-box">
+        <div class="ekskul-header">
+          <h4>Pengambilan Rapor Siswa</h4>
+          <p>Momen silaturahmi, komunikasi, dan penyerahan laporan hasil belajar siswa bersama orang tua/wali murid SD Negeri 13 Pendopo.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item" onclick="bukaFoto('assets/Pembagianrapotr1.jpeg', 'Pembagian Rapor Siswa di Halaman Sekolah')">
+            <img src="assets/Pembagianrapotr1.jpeg" alt="Pembagian Rapor 1">
+            <figcaption>Pembagian Rapor</figcaption>
+          </figure>
+          <figure class="gallery-item" onclick="bukaFoto('assets/Pembagianraport2.jpeg', 'Suasana Pembagian Rapor Siswa')">
+            <img src="assets/Pembagianraport2.jpeg" alt="Pembagian Rapor 2">
+            <figcaption>Suasana Kegiatan</figcaption>
+          </figure>
+          <figure class="gallery-item" onclick="bukaFoto('assets/Pembagianraport3.jpeg', 'Foto Bersama Siswa dan Orang Tua')">
+            <img src="assets/Pembagianraport3.jpeg" alt="Pembagian Rapor 3">
+            <figcaption>Foto Bersama</figcaption>
+          </figure>
+          <figure class="gallery-item" onclick="bukaFoto('assets/Pertemuanwm1.jpeg', 'Pertemuan Wali Murid di Ruang Kelas')">
+            <img src="assets/Pertemuanwm1.jpeg" alt="Pertemuan Wali Murid 1">
+            <figcaption>Pertemuan Wali Murid</figcaption>
+          </figure>
+          <figure class="gallery-item" onclick="bukaFoto('assets/Pertemuanwm2.jpeg', 'Silaturahmi dan Koordinasi dengan Orang Tua')">
+            <img src="assets/Pertemuanwm2.jpeg" alt="Pertemuan Wali Murid 2">
+            <figcaption>Koordinasi Orang Tua</figcaption>
+          </figure>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MODAL LIGHTBOX (PERBESAR FOTO) -->
+  <div class="lightbox" id="lightboxModal" onclick="tutupFoto()">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightboxImg" src="" alt="Perbesar Foto">
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>SD Negeri 13 Pendopo</h4>
+          <p>Sekolah dasar negeri yang berkomitmen mencetak peserta didik unggul dalam prestasi, berkarakter Pancasila, dan peduli lingkungan.</p>
+        </div>
+        <div>
+          <h4>Menu Cepat</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil Sekolah</a></li>
+            <li><a href="guru.html">Guru &amp; Tendik</a></li>
+            <li><a href="kegiatan.html">Sarana &amp; Prasarana</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Alamat &amp; Kontak</h4>
+          <p>Desa Gunung Meraksa Baru, Kecamatan Pendopo, Kabupaten Empat Lawang, Sumatera Selatan 31593</p>
+          <p>Email: sdn13pendopo@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 SD Negeri 13 Pendopo. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT MENU GARIS 3, DROPDOWN & LIGHTBOX -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.dropdown-toggle').forEach(toggle => {
+      toggle.addEventListener('click', (e) => {
+        e.preventDefault();
+        toggle.parentElement.classList.toggle('open');
+      });
+    });
+
+    function bukaFoto(sumber, keterangan) {
+      document.getElementById('lightboxImg').src = sumber;
+      document.getElementById('lightboxCaption').textContent = keterangan;
+      document.getElementById('lightboxModal').classList.add('open');
+    }
+
+    function tutupFoto() {
+      document.getElementById('lightboxModal').classList.remove('open');
+    }
+  </script>
+
+</body>
+</html>

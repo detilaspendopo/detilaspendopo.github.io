@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Sekolah - SD Negeri 13 Pendopo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="brand">
+        <img src="assets/logodetilas.jpeg" alt="Logo SD Negeri 13 Pendopo">
+        <div class="brand-text">
+          <h1>SD Negeri 13 Pendopo</h1>
+          <span>Kabupaten Empat Lawang</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Beranda</a></li>
+
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle active">Profil <span>&#9662;</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="profil.html#identitas">Identitas Sekolah</a></li>
+            <li><a href="profil.html#vmt">Visi, Misi &amp; Tujuan</a></li>
+            <li><a href="guru.html">Guru &amp; Tendik</a></li>
+            <li><a href="kegiatan.html#fasilitas">Sarana &amp; Prasarana</a></li>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle">Kegiatan <span>&#9662;</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="kegiatan.html#pembiasaan">Pembiasaan Karakter</a></li>
+            <li><a href="kegiatan.html#ekskul">Ekstrakurikuler</a></li>
+          </ul>
+        </li>
+
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HEADER HALAMAN -->
+  <section class="page-header">
+    <div class="container">
+      <h2 id="pageTitle">Profil Sekolah</h2>
+      <p id="pageDesc">Mengenal lebih dekat identitas, visi, misi, dan tujuan SD Negeri 13 Pendopo</p>
+    </div>
+  </section>
+
+  <!-- KONTEN PROFIL -->
+  <section class="section">
+    <div class="container">
+
+      <!-- BAGIAN 1: IDENTITAS SEKOLAH -->
+      <div id="identitas" class="profil-tab">
+        <div class="section-title">
+          <h3>Identitas Sekolah</h3>
+        </div>
+
+        <div class="info-box">
+          <table class="info-table">
+            <tr>
+              <td>Nama Sekolah</td>
+              <td>: SD Negeri 13 Pendopo</td>
+            </tr>
+            <tr>
+              <td>Alamat</td>
+              <td>: Desa Gunung Meraksa Baru, Kecamatan Pendopo</td>
+            </tr>
+            <tr>
+              <td>Kabupaten / Provinsi</td>
+              <td>: Kabupaten Empat Lawang, Sumatera Selatan</td>
+            </tr>
+            <tr>
+              <td>Kode Pos</td>
+              <td>: 31593</td>
+            </tr>
+            <tr>
+              <td>Email Resmi</td>
+              <td>: sdn13pendopo@gmail.com</td>
+            </tr>
+            <tr>
+              <td>Status Sekolah</td>
+              <td>: Negeri</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+
+      <!-- BAGIAN 2: VISI, MISI & TUJUAN -->
+      <div id="vmt" class="profil-tab" style="display: none;">
+        <div class="vmt-wrapper">
+          <!-- Kartu Visi -->
+          <div class="visi-hero">
+            <span class="visi-label">Visi Sekolah</span>
+            <p>"Terwujudnya generasi beriman &amp; berakhlak mulia yang Mandiri, kolaboratif, dan siap menghadapi tantangan zaman"</p>
+          </div>
+
+          <!-- Misi: 4 Kotak Terpisah -->
+          <h4 class="vmt-sub-title">&#127919; Misi Sekolah</h4>
+          <div class="vmt-grid-4">
+            <div class="vmt-item-card misi-item">
+              <div class="vmt-badge">01</div>
+              <div class="vmt-item-content">
+                <h5>Iman &amp; Akhlak Mulia</h5>
+                <p>Menanamkan nilai-nilai keimanan dan akhlak mulia melalui program pembiasaan dan keteladanan dalam lingkungan belajar yang agamis dan berbudaya.</p>
+              </div>
+            </div>
+
+            <div class="vmt-item-card misi-item">
+              <div class="vmt-badge">02</div>
+              <div class="vmt-item-content">
+                <h5>Kemandirian &amp; Kreativitas</h5>
+                <p>Menyelenggarakan pembelajaran yang berpusat pada siswa untuk mengembangkan kemandirian, nalar kritis, dan kreativitas.</p>
+              </div>
+            </div>
+
+            <div class="vmt-item-card misi-item">
+              <div class="vmt-badge">03</div>
+              <div class="vmt-item-content">
+                <h5>Kolaborasi &amp; Komunikasi</h5>
+                <p>Mengembangkan keterampilan sosial dan komunikasi siswa melalui pembelajaran berbasis proyek dan kerja kelompok yang melatih semangat kolaborasi.</p>
+              </div>
+            </div>
+
+            <div class="vmt-item-card misi-item">
+              <div class="vmt-badge">04</div>
+              <div class="vmt-item-content">
+                <h5>Literasi Digital &amp; Global</h5>
+                <p>Membekali siswa dengan literasi digital dan wawasan global agar mampu beradaptasi dan berkontribusi dalam menghadapi tantangan zaman.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tujuan: 4 Kotak Terpisah -->
+          <h4 class="vmt-sub-title" style="margin-top: 40px;">&#127775; Tujuan Sekolah</h4>
+          <div class="vmt-grid-4">
+            <div class="vmt-item-card tujuan-item">
+              <div class="vmt-badge">01</div>
+              <div class="vmt-item-content">
+                <h5>Kebiasaan Baik &amp; Karakter</h5>
+                <p>Membentuk kebiasaan baik siswa dalam beribadah, bersikap jujur, santun, dan peduli terhadap sesama sebagai wujud karakter beriman dan berakhlak mulia.</p>
+              </div>
+            </div>
+
+            <div class="vmt-item-card tujuan-item">
+              <div class="vmt-badge">02</div>
+              <div class="vmt-item-content">
+                <h5>Literasi &amp; Numerasi</h5>
+                <p>Menguasai kompetensi dasar literasi dan numerasi sebagai fondasi utama untuk menumbuhkan kemandirian dan semangat belajar sepanjang hayat.</p>
+              </div>
+            </div>
+
+            <div class="vmt-item-card tujuan-item">
+              <div class="vmt-badge">03</div>
+              <div class="vmt-item-content">
+                <h5>Kerja Sama &amp; Empati</h5>
+                <p>Menumbuhkan kemampuan siswa untuk bekerja sama dalam kelompok, saling menghargai, dan berbagi dengan teman dalam kegiatan belajar dan bermain.</p>
+              </div>
+            </div>
+
+            <div class="vmt-item-card tujuan-item">
+              <div class="vmt-badge">04</div>
+              <div class="vmt-item-content">
+                <h5>Rasa Ingin Tahu &amp; Teknologi</h5>
+                <p>Membangun rasa ingin tahu dan kreativitas siswa melalui kegiatan pembelajaran yang menyenangkan serta pengenalan lingkungan dan teknologi secara positif.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>SD Negeri 13 Pendopo</h4>
+          <p>Sekolah dasar negeri yang berkomitmen mencetak peserta didik unggul dalam prestasi, berkarakter Pancasila, dan peduli lingkungan.</p>
+        </div>
+        <div>
+          <h4>Menu Cepat</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil Sekolah</a></li>
+            <li><a href="guru.html">Guru &amp; Tendik</a></li>
+            <li><a href="kegiatan.html">Sarana &amp; Prasarana</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Alamat &amp; Kontak</h4>
+          <p>Desa Gunung Meraksa Baru, Kecamatan Pendopo, Kabupaten Empat Lawang, Sumatera Selatan 31593</p>
+          <p>Email: sdn13pendopo@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 SD Negeri 13 Pendopo. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT MENU GARIS 3, DROPDOWN & PINDAH BAGIAN TANPA SCROLL -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.dropdown-toggle').forEach(toggle => {
+      toggle.addEventListener('click', (e) => {
+        e.preventDefault();
+        toggle.parentElement.classList.toggle('open');
+      });
+    });
+
+    // Fungsi menampilkan hanya 1 bagian (Identitas ATAU Visi, Misi & Tujuan)
+    function tampilkanBagianProfil() {
+      const hash = window.location.hash || '#identitas';
+      const identitas = document.getElementById('identitas');
+      const vmt = document.getElementById('vmt');
+      const pageTitle = document.getElementById('pageTitle');
+      const pageDesc = document.getElementById('pageDesc');
+
+      if (hash === '#vmt') {
+        identitas.style.display = 'none';
+        vmt.style.display = 'block';
+        pageTitle.textContent = 'Visi, Misi & Tujuan';
+        pageDesc.textContent = 'Arah dan tujuan pendidikan SD Negeri 13 Pendopo';
+      } else {
+        identitas.style.display = 'block';
+        vmt.style.display = 'none';
+        pageTitle.textContent = 'Identitas Sekolah';
+        pageDesc.textContent = 'Profil dan informasi umum SD Negeri 13 Pendopo';
+      }
+
+      // Tutup menu garis 3 otomatis setelah diklik
+      navLinks.classList.remove('active');
+      window.scrollTo(0, 0);
+    }
+
+    window.addEventListener('hashchange', tampilkanBagianProfil);
+    window.addEventListener('load', tampilkanBagianProfil);
+  </script>
+
+</body>
+</html>
